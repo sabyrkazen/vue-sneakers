@@ -1,7 +1,7 @@
 <script setup lang="ts"></script>
 
 <template>
-  <h1>Vue Sneakers</h1>
+  <div class="w-4/5 h-screen mx-auto bg-white rounded-xl shadow-xl mt-14">
+    <h1>Vue Sneakers</h1>
+  </div>
 </template>
-
-<style scoped></style>
